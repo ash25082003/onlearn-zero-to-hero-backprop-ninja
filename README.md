@@ -50,9 +50,10 @@ into images - the famous dlogits "pull up the answer, push down the rest" pictur
 zero-sum structure BatchNorm forces on its gradient, the bias gradient that flatlines at
 zero exactly as Module 4 predicted, and an atomized-vs-collapsed speed race.
 
-Next up: the next lecture in the course - **makemore Part 5: Building a WaveNet** - where
-the network you can now backprop blindfolded gets deeper, hierarchical, and a lot more
-like the real thing.
+Next up: **[Module 6 - Build a WaveNet](https://onlearn.app/projects/nn-zero-to-hero/wavenet)**,
+where the network you can now backprop blindfolded gets deeper and hierarchical - eight
+characters of context, fused two at a time - and a bug hiding in your own BatchNorm is
+waiting to be caught.
 
 ---
 
